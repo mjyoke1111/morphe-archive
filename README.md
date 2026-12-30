@@ -700,7 +700,6 @@ Use this archive at your own risk. I do not verify every repository listed here,
 | 645 | `MrZen287/zensetting-patches` | [Open](https://github.com/MrZen287/zensetting-patches) | [Add Source](https://morphe.software/add-source?github=MrZen287/zensetting-patches) |
 | 646 | `Mubelotix/my-morphe-patches` | [Open](https://github.com/Mubelotix/my-morphe-patches) | [Add Source](https://morphe.software/add-source?github=Mubelotix/my-morphe-patches) |
 | 647 | `MuguDEV/ben-thamizha-patches` | [Open](https://github.com/MuguDEV/ben-thamizha-patches) | [Add Source](https://morphe.software/add-source?github=MuguDEV/ben-thamizha-patches) |
-| 648 | `muhib-karim/Rambler-Bangla` | [Open](https://github.com/muhib-karim/Rambler-Bangla) | [Add Source](https://morphe.software/add-source?github=muhib-karim/Rambler-Bangla) |
 | 649 | `murikbmx/yanmus` | [Open](https://github.com/murikbmx/yanmus) | [Add Source](https://morphe.software/add-source?github=murikbmx/yanmus) |
 | 650 | `murilosimao/swiftkey-patch` | [Open](https://github.com/murilosimao/swiftkey-patch) | [Add Source](https://morphe.software/add-source?github=murilosimao/swiftkey-patch) |
 | 651 | `mustiiiiiiiii/x-country-filter` | [Open](https://github.com/mustiiiiiiiii/x-country-filter) | [Add Source](https://morphe.software/add-source?github=mustiiiiiiiii/x-country-filter) |
